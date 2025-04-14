@@ -30,7 +30,7 @@ This app helps users who want to keep a journal but struggle with remembering to
 
 * Read individual entries
 
-Delete entries
+* Delete entries
 
 ### Wireframes
 Wireframe drawings were created and added to the Wiki (see previous page). Screens include:

@@ -41,7 +41,7 @@ Wireframe drawings were created and added to the Wiki (see previous page). Scree
 
 * View entry screen
 
-Version Changelog
+### Version Changelog
 ### v1.0 – Initial Outline Created
 * Planned features and app structure documented
 
